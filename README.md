@@ -38,7 +38,7 @@ available; lifecycle buttons explain why they are disabled.
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/skill-compass.git
+git clone https://github.com/yinyoudexing/skill-compass.git
 cd skill-compass
 ./install.sh --dry-run
 ./install.sh

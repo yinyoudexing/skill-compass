@@ -31,7 +31,7 @@ Skill Compass 是 macOS 上本地优先的个人 Agent Skill 启动台。忘记 
 ## 安装
 
 ```bash
-git clone https://github.com/YOUR_ACCOUNT/skill-compass.git
+git clone https://github.com/yinyoudexing/skill-compass.git
 cd skill-compass
 ./install.sh --dry-run
 ./install.sh
