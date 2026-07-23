@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.playwright-cli/
+*.log
+coverage/
+dist/
+release/
+backups/
+summaries.local.zh.json
+.env
+.env.*
+!.env.example
